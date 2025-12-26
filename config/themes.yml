@@ -1,0 +1,52 @@
+protest_unrest :
+- protest
+- demonstrations
+- riot
+- strike
+- unrest
+
+repression_rights :
+- crackdown
+- detained
+- arrest
+- censorship
+- police raid
+
+elections_politics :
+- election
+- vote
+- opposition
+- parliament
+- referendum
+
+coup_military :
+- coup 
+- mutiny
+- junta
+- military takeover
+- war
+
+sanctions_external :
+- sanctions 
+- export ban
+- embargo
+- blacklisted
+
+terror_violence :
+- bombing
+- militant 
+- attack
+- killed
+- terrorist
+- gang
+- shooting
+- hate crime
+- genocide
+
+economic_stress :
+- inflation
+- currency crash
+- food prices
+- economic crisis
+- unemployment
+- recession 
